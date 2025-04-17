@@ -1,5 +1,3 @@
-# Welcome to the ScrapeWeb wiki! 
-
 ## 🕵️‍♂️ What ScrapeWeb Does
 ScrapeWeb is a desktop application that helps you extract titles and links from blog-style pages by specifying **CSS selectors**. It outputs your results in **JSON** and/or **Markdown** formats for further use.
 
